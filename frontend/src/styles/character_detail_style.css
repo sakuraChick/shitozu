@@ -1,10 +1,24 @@
-/* 商品詳細ページ。site.css のトークン（--surface, --muted, --accent, --border）を使う。 */
+/* Product detail page. Uses the tokens defined in site.css
+   (--surface, --muted, --accent, --border). */
 
 .detail-page {
   padding-block: 48px 100px;
 }
 
-/* ---------- パンくず ---------- */
+/* ---------- Async states ---------- */
+
+.async-state {
+  padding-block: 80px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.async-error {
+  color: var(--accent);
+}
+
+/* ---------- Breadcrumb ---------- */
 
 .detail-breadcrumb {
   display: flex;
@@ -29,7 +43,7 @@
   color: var(--text);
 }
 
-/* ---------- レイアウト ---------- */
+/* ---------- Layout ---------- */
 
 .detail-layout {
   display: grid;
@@ -53,7 +67,7 @@
   object-fit: cover;
 }
 
-/* ---------- 商品情報 ---------- */
+/* ---------- Product information ---------- */
 
 .detail-info .eyebrow {
   margin-bottom: 12px;
@@ -82,7 +96,7 @@
   font-size: 11px;
 }
 
-/* ---------- 在庫バッジ ---------- */
+/* ---------- Stock badge ---------- */
 
 .stock-badge {
   display: inline-flex;
@@ -100,7 +114,7 @@
   background: currentColor;
 }
 
-/* 色だけでなく文言でも状態を伝えている（StockBadge.jsx を参照）。 */
+/* The wording carries the state as well as the colour — see StockBadge.jsx. */
 .stock-badge-in {
   color: #7fb98a;
 }
@@ -120,7 +134,7 @@
   line-height: 2;
 }
 
-/* ---------- 購入操作 ---------- */
+/* ---------- Purchase controls ---------- */
 
 .detail-actions {
   display: flex;
@@ -217,7 +231,7 @@
   outline-offset: 3px;
 }
 
-/* ---------- 仕様表 ---------- */
+/* ---------- Specification table ---------- */
 
 .spec-table {
   margin: 32px 0 0;
@@ -244,7 +258,7 @@
   margin: 0;
 }
 
-/* ---------- 狭い画面 ---------- */
+/* ---------- Narrow screens ---------- */
 
 @media (max-width: 860px) {
   .detail-layout {

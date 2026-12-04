@@ -5,10 +5,11 @@ import QuantityPicker from "../modules/QuantityPicker.jsx";
 import ProductSpecTable from "../modules/ProductSpecTable.jsx";
 
 /**
- * 商品詳細ページ。表示だけを担当し、データの取得も経路の解決も行わない。
+ * Product detail view. Presentation only — it neither fetches data nor reads
+ * the route. Everything it needs arrives as props, which is what lets the
+ * data source change without touching this file.
  *
- * name / description / price / stock は必須。
- * 残りは表示を補うための任意の props。
+ * name, description, price and stock are required; the rest is optional.
  */
 function CharacterDetailPage({
   name,
@@ -23,7 +24,7 @@ function CharacterDetailPage({
   const isSoldOut = stock <= 0;
 
   return (
-    <main className="page-shell detail-page">
+    <>
       <nav className="detail-breadcrumb" aria-label="パンくずリスト">
         <Link to="/stock">在庫情報</Link>
         <span aria-hidden="true">/</span>
@@ -54,7 +55,7 @@ function CharacterDetailPage({
           <ProductSpecTable details={details} />
         </div>
       </div>
-    </main>
+    </>
   );
 }
 

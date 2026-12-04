@@ -1,8 +1,8 @@
 /**
- * 商品仕様の一覧。
+ * Product specification list.
  *
- * 項目と値の対応なので dl を使う。見た目のための div ではなく、
- * 構造そのものが「定義リスト」であることを示しておく。
+ * Marked up as a dl because the content genuinely is term/value pairs. A
+ * stack of divs would look the same and tell assistive technology nothing.
  */
 function ProductSpecTable({ details }) {
   if (!details || details.length === 0) {

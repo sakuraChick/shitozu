@@ -6,10 +6,12 @@ import momokaImage from "../assets/images/kawaragi-momoka.jpeg";
 import ikuyoImage from "../assets/images/kita-ikuyo.PNG";
 
 /**
- * 商品カタログ。StockPage と CharacterDetailPage の唯一のデータ源。
+ * Fixture catalogue.
  *
- * バックエンドが用意できたら、この配列を API からの取得に差し替えるだけで済む。
- * 画面側はこの形だけを知っていればよい。
+ * The pages now read from the API (src/api/products.js), so nothing in the
+ * running app imports this. It is kept as the reference shape for the
+ * endpoint contract and as seed data for the back end — if the two ever
+ * disagree, this file is what the front end was written against.
  */
 export const products = [
   {
@@ -116,7 +118,7 @@ export const products = [
   },
 ];
 
-/** slug から一件を探す。見つからなければ undefined。 */
+/** Find one product by slug, or undefined when there is no match. */
 export function findProductBySlug(slug) {
   return products.find((product) => product.slug === slug);
 }

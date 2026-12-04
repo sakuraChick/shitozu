@@ -3,9 +3,10 @@ import { useState } from "react";
 const MIN_QUANTITY = 1;
 
 /**
- * 数量の選択。在庫数を上限として、それ以上は選べないようにする。
+ * Quantity selector, clamped to the available stock.
  *
- * 制御コンポーネント。選ばれた数量を親が知る必要があるときは onChange を渡す。
+ * Controlled component. Pass onChange when the parent needs to know the
+ * selected quantity.
  */
 function QuantityPicker({ max, onChange }) {
   const [quantity, setQuantity] = useState(MIN_QUANTITY);

@@ -1,23 +1,35 @@
+import { useCallback } from "react";
 import { useParams } from "react-router-dom";
-import { findProductBySlug } from "../../data/products.js";
+import { fetchProductBySlug } from "../../api/products.js";
+import { useAsyncData } from "../../hooks/useAsyncData.js";
+import AsyncBoundary from "../ui/AsyncBoundary.jsx";
 import CharacterDetailPage from "./CharacterDetailPage.jsx";
-import NotFoundPage from "./NotFoundPage.jsx";
 
 /**
- * 経路 /stock/:productSlug のデータ解決を担当する層。
+ * Data layer for /stock/:productSlug.
  *
- * 表示は CharacterDetailPage に任せ、ここは「どの商品か」を決めるだけ。
- * バックエンドが用意できたら、差し替えるのはこのファイルだけで済む。
+ * This file decides *which* product to show and deals with loading and
+ * failure. CharacterDetailPage below it only renders. Keeping the two apart
+ * means a change of data source — local fixtures today, the API now, a
+ * router loader later — touches this file and nothing else.
  */
 function CharacterDetailRoute() {
   const { productSlug } = useParams();
-  const product = findProductBySlug(productSlug);
 
-  if (!product) {
-    return <NotFoundPage />;
-  }
+  const loadProduct = useCallback(
+    (signal) => fetchProductBySlug(productSlug, signal),
+    [productSlug],
+  );
 
-  return <CharacterDetailPage {...product} />;
+  const { data: product, error, isLoading } = useAsyncData(loadProduct, [productSlug]);
+
+  return (
+    <main className="page-shell detail-page">
+      <AsyncBoundary isLoading={isLoading} error={error}>
+        {product && <CharacterDetailPage {...product} />}
+      </AsyncBoundary>
+    </main>
+  );
 }
 
 export default CharacterDetailRoute;

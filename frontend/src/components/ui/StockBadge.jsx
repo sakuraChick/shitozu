@@ -1,10 +1,10 @@
 const LOW_STOCK_THRESHOLD = 5;
 
 /**
- * 在庫状況の表示。
+ * Describe stock level.
  *
- * 状態は色だけでなく文言でも伝える。色覚特性や高コントラスト設定の利用者にも
- * 同じ情報が届くようにするため。
+ * The state is carried by wording as well as colour, so the same information
+ * reaches readers using high-contrast modes or with colour vision deficiency.
  */
 function describeStock(stock) {
   if (stock <= 0) {

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6042dd94-3286-47c5-b900-07339588579e" name="Changes" comment="updated href in stock" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sakuraChick&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sakuraChick/shitozu&quot;,
+    &quot;accountId&quot;: &quot;42637e87-3038-43c1-860b-91c6300f5ff5&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.041325311142387" />
+      <entry key="MS500" value="4.529506614927923" />
+      <entry key="S2" value="6.195979878551804" />
+      <entry key="S5" value="6.659336097457321" />
+      <entry key="S10" value="6.8383602738320635" />
+      <entry key="S30" value="9.992116621889407" />
+      <entry key="S60" value="21.28507208979678" />
+      <entry key="M2" value="40.88721093239876" />
+      <entry key="M5" value="71.98308461838597" />
+      <entry key="M10" value="99.86094906343612" />
+      <entry key="M15" value="118.45105875224965" />
+      <entry key="M30" value="179.24752203569088" />
+      <entry key="H1" value="327.6324537891221" />
+      <entry key="H2" value="538.5092648581531" />
+      <entry key="H4" value="731.652876868093" />
+      <entry key="D1" value="975.4254153902112" />
+      <entry key="W1" value="1027.8913009007906" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.155571508336813E-152" />
+      <entry key="S5" value="2.1548893453911313E-61" />
+      <entry key="S10" value="4.642078570415553E-31" />
+      <entry key="S30" value="7.742909127309223E-11" />
+      <entry key="S60" value="8.799380164141788E-6" />
+      <entry key="M2" value="0.002966374919685949" />
+      <entry key="M5" value="0.09747479212086353" />
+      <entry key="M10" value="0.31396739614995944" />
+      <entry key="M15" value="0.48920919044476896" />
+      <entry key="M30" value="1.2701247553506998" />
+      <entry key="H1" value="5.378484228464963" />
+      <entry key="H2" value="17.65654397477802" />
+      <entry key="H4" value="35.13998003673251" />
+      <entry key="D1" value="64.47019735555435" />
+      <entry key="W1" value="71.71187590775133" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.9688688483690913" />
+      <entry key="MS500" value="4.490989262702006" />
+      <entry key="S2" value="6.18296869851868" />
+      <entry key="S5" value="6.653773161696417" />
+      <entry key="S10" value="6.835416069753955" />
+      <entry key="S30" value="9.987155084305234" />
+      <entry key="S60" value="21.27061768984713" />
+      <entry key="M2" value="40.862800108456916" />
+      <entry key="M5" value="72.05236954761605" />
+      <entry key="M10" value="100.15410913546853" />
+      <entry key="M15" value="118.92400692181202" />
+      <entry key="M30" value="180.5072214768097" />
+      <entry key="H1" value="333.0029259062679" />
+      <entry key="H2" value="556.1585151857611" />
+      <entry key="H4" value="766.7870425133879" />
+      <entry key="D1" value="1039.8940593010273" />
+      <entry key="W1" value="1099.6029345805991" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LzwQFvVJpSNSxD1Qb8K1Yln0KQ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/sakurachick/Programme/shitozu&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/frontend" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/src/assets" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6042dd94-3286-47c5-b900-07339588579e" name="Changes" comment="" />
+      <created>1794470186096</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794470186096</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.py" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="updated href in stock" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated href in stock" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

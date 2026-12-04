@@ -1,4 +1,4 @@
-function StockCard({ image, name, status, href = "#", linkLabel = "詳細を見る" }) {
+function StockCard({ image, name, status, href, linkLabel = "詳細を見る" }) {
   return (
     <article className="stock-card">
       <img src={image} alt={name} />

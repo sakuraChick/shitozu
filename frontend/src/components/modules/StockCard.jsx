@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function StockCard({ image, name, status, href, linkLabel = "詳細を見る" }) {
   return (
     <article className="stock-card">
@@ -5,10 +7,13 @@ function StockCard({ image, name, status, href, linkLabel = "詳細を見る" })
       <div>
         <p className="eyebrow">{status}</p>
         <h2>{name}</h2>
-        <a className="stock-link" href={href}>{linkLabel}<span aria-hidden="true">→</span></a>
+        <Link className="stock-link" to={href}>
+          {linkLabel}
+          <span aria-hidden="true">→</span>
+        </Link>
       </div>
     </article>
-  )
+  );
 }
 
-export default StockCard
+export default StockCard;

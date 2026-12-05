@@ -1,18 +1,13 @@
-import sakiko from "../../assets/images/togawa-sakiko.PNG";
-import mutsumi from "../../assets/images/wakaba-mutsumi.JPG";
-import subaru from "../../assets/images/awa-subaru.JPG";
-import nina from "../../assets/images/iseri-nina.JPG";
-import momoka from "../../assets/images/kawaragi-momoka.jpeg";
-import ikuyo from "../../assets/images/kita-ikuyo.PNG";
+import { useCallback } from "react";
+import { fetchProducts } from "../../api/products.js";
+import { useAsyncData } from "../../hooks/useAsyncData.js";
+import AsyncBoundary from "../ui/AsyncBoundary.jsx";
 import StockCard from "../modules/StockCard.jsx";
 
-
 function StockPage() {
-  const items = [
-    [sakiko, "豊川祥子", "AVAILABLE SOON", "/stock/sakiko"], [mutsumi, "若葉睦", "COLLECTION", "/stock/mutsumi"],
-    [subaru, "安和昴", "COLLECTION", "/stock/subaru"], [nina, "井芹仁菜", "COLLECTION", "/stock/nina"],
-    [momoka, "河原木桃香", "COMING SOON", "/stock/momoka", "発売情報"], [ikuyo, "喜多郁代", "COLLECTION", "/stock/ikuyo"],
-  ]
+  const loadProducts = useCallback((signal) => fetchProducts(signal), []);
+  const { data: products, error, isLoading } = useAsyncData(loadProducts, []);
+
   return (
     <main className="page-shell stock-page">
       <header className="stock-heading">
@@ -20,11 +15,23 @@ function StockPage() {
         <h1 className="page-title">在庫情報</h1>
         <p className="page-intro">現在のコレクションをご覧ください。販売状況は随時更新します。</p>
       </header>
-      <div className="stock-grid">
-        {items.map(([image, name, status, href, label]) => <StockCard key={name} image={image} name={name} status={status} href={href} linkLabel={label} />)}
-      </div>
+
+      <AsyncBoundary isLoading={isLoading} error={error}>
+        <div className="stock-grid">
+          {products?.map((product) => (
+            <StockCard
+              key={product.slug}
+              image={product.image}
+              name={product.name}
+              status={product.status}
+              href={`/stock/${product.slug}`}
+              linkLabel={product.stock > 0 ? undefined : "発売情報"}
+            />
+          ))}
+        </div>
+      </AsyncBoundary>
     </main>
-  )
+  );
 }
 
-export default StockPage
+export default StockPage;

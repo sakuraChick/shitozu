@@ -1,0 +1,286 @@
+/* Product detail page. Uses the tokens defined in site.css
+   (--surface, --muted, --accent, --border). */
+
+.detail-page {
+  padding-block: 48px 100px;
+}
+
+/* ---------- Async states ---------- */
+
+.async-state {
+  padding-block: 80px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.async-error {
+  color: var(--accent);
+}
+
+/* ---------- Breadcrumb ---------- */
+
+.detail-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.detail-breadcrumb a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color .2s;
+}
+
+.detail-breadcrumb a:hover {
+  color: var(--text);
+}
+
+.detail-breadcrumb [aria-current="page"] {
+  color: var(--text);
+}
+
+/* ---------- Layout ---------- */
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 64px);
+  align-items: start;
+}
+
+.detail-media {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #202428;
+}
+
+.detail-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+/* ---------- Product information ---------- */
+
+.detail-info .eyebrow {
+  margin-bottom: 12px;
+}
+
+.detail-name {
+  margin-bottom: 24px;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.price-value {
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+
+.price-note {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* ---------- Stock badge ---------- */
+
+.stock-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 28px;
+  font-size: 12px;
+  letter-spacing: .04em;
+}
+
+.stock-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* The wording carries the state as well as the colour — see StockBadge.jsx. */
+.stock-badge-in {
+  color: #7fb98a;
+}
+
+.stock-badge-low {
+  color: var(--accent);
+}
+
+.stock-badge-out {
+  color: var(--muted);
+}
+
+.detail-description {
+  margin: 0 0 32px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* ---------- Purchase controls ---------- */
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-block: 24px;
+  border-block: 1px solid var(--border);
+}
+
+.quantity-picker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-label {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.quantity-button {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.quantity-button:hover:not(:disabled) {
+  background: rgba(255, 255, 255, .06);
+}
+
+.quantity-button:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: .45;
+}
+
+.quantity-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.quantity-value {
+  min-width: 28px;
+  font-size: 15px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.buy-button {
+  flex: 1;
+  min-width: 200px;
+  padding: 14px 28px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #15171a;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+
+.buy-button:hover:not(:disabled) {
+  background: transparent;
+  color: var(--accent);
+}
+
+.buy-button:disabled {
+  border-color: var(--border);
+  background: transparent;
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+.buy-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Specification table ---------- */
+
+.spec-table {
+  margin: 32px 0 0;
+}
+
+.spec-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 16px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.spec-row:last-child {
+  border-bottom: 0;
+}
+
+.spec-row dt {
+  color: var(--muted);
+}
+
+.spec-row dd {
+  margin: 0;
+}
+
+/* ---------- Narrow screens ---------- */
+
+@media (max-width: 860px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-media img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 480px) {
+  .detail-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .buy-button {
+    width: 100%;
+  }
+
+  .spec-row {
+    grid-template-columns: 100px minmax(0, 1fr);
+  }
+}

@@ -4,18 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6042dd94-3286-47c5-b900-07339588579e" name="Changes" comment="updated gitignore">
+    <list default="true" id="6042dd94-3286-47c5-b900-07339588579e" name="Changes" comment="updated backend">
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/dev.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/dev.sh" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pyproject.toml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/backend/database/mongodb.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/database/mongodb.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/backend/database/stock.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/database/stock.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/backend/src/backend/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/src/backend/models/product.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/models/product.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/backend/uv.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,61 +41,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6411572099497387" />
-      <entry key="MS500" value="4.341751437853831" />
-      <entry key="S2" value="7.02079797485284" />
-      <entry key="S5" value="8.08606385907861" />
-      <entry key="S10" value="8.65358018465254" />
-      <entry key="S30" value="15.419905072964712" />
-      <entry key="S60" value="26.912687572224893" />
-      <entry key="M2" value="40.53543989162586" />
-      <entry key="M5" value="58.82409194432386" />
-      <entry key="M10" value="86.88768986717893" />
-      <entry key="M15" value="122.91968484665695" />
-      <entry key="M30" value="227.09570281606756" />
-      <entry key="H1" value="396.5786162445705" />
-      <entry key="H2" value="682.2302751035479" />
-      <entry key="H4" value="1060.6038825752082" />
-      <entry key="D1" value="1744.7022240321342" />
-      <entry key="W1" value="1925.370423333463" />
+      <entry key="MS100" value="1.7909324787474619" />
+      <entry key="MS500" value="4.754565817409372" />
+      <entry key="S2" value="13.50613803699091" />
+      <entry key="S5" value="22.229622288822117" />
+      <entry key="S10" value="28.347525797686835" />
+      <entry key="S30" value="39.877062744591974" />
+      <entry key="S60" value="46.85211288489931" />
+      <entry key="M2" value="52.56468555694515" />
+      <entry key="M5" value="68.8579079787366" />
+      <entry key="M10" value="100.0967210098481" />
+      <entry key="M15" value="135.1578544874059" />
+      <entry key="M30" value="239.5604049150856" />
+      <entry key="H1" value="414.4980408833288" />
+      <entry key="H2" value="706.8428485906644" />
+      <entry key="H4" value="1095.4194983453242" />
+      <entry key="D1" value="1806.4158704120196" />
+      <entry key="W1" value="1995.7460400024504" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="5.39261551120001E-181" />
-      <entry key="S2" value="8.569389874684712E-46" />
-      <entry key="S5" value="9.415235334049905E-19" />
-      <entry key="S10" value="1.0071544313156168E-9" />
-      <entry key="S30" value="0.001324766999751712" />
-      <entry key="S60" value="0.05023272508636913" />
-      <entry key="M2" value="0.34778338164802947" />
-      <entry key="M5" value="1.9038660544685835" />
-      <entry key="M10" value="5.759862023573037" />
-      <entry key="M15" value="9.74528435867172" />
-      <entry key="M30" value="19.63958585664365" />
-      <entry key="H1" value="34.543702683510496" />
-      <entry key="H2" value="56.13376645533048" />
-      <entry key="H4" value="84.448945745071" />
-      <entry key="D1" value="142.82688545215487" />
-      <entry key="W1" value="159.85728003036405" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="9.264948316017824E-156" />
+      <entry key="S5" value="9.713783489773551E-63" />
+      <entry key="S10" value="1.0229977715986864E-31" />
+      <entry key="S30" value="6.1810991173057E-11" />
+      <entry key="S60" value="1.0850502272102078E-5" />
+      <entry key="M2" value="0.005111405990849317" />
+      <entry key="M5" value="0.35198893487852084" />
+      <entry key="M10" value="2.4766143810752412" />
+      <entry key="M15" value="5.551692325241127" />
+      <entry key="M30" value="14.82339775936186" />
+      <entry key="H1" value="30.010733166901097" />
+      <entry key="H2" value="52.321241748495574" />
+      <entry key="H4" value="81.53069826590088" />
+      <entry key="D1" value="141.99218889213293" />
+      <entry key="W1" value="159.7234839589681" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5877626160561937" />
-      <entry key="MS500" value="4.30510568870907" />
-      <entry key="S2" value="7.006848114889966" />
-      <entry key="S5" value="8.07981050153288" />
-      <entry key="S10" value="8.649909806766274" />
-      <entry key="S30" value="15.416589453716153" />
-      <entry key="S60" value="26.95407064769476" />
-      <entry key="M2" value="40.86525228181243" />
-      <entry key="M5" value="60.701142875027195" />
-      <entry key="M10" value="92.6131588412637" />
-      <entry key="M15" value="132.6277426087742" />
-      <entry key="M30" value="246.69960563214238" />
-      <entry key="H1" value="431.09280638984563" />
-      <entry key="H2" value="738.3415574700049" />
-      <entry key="H4" value="1145.037026483298" />
-      <entry key="D1" value="1887.5250648171298" />
-      <entry key="W1" value="2085.2270696449054" />
+      <entry key="MS100" value="1.7456479607072473" />
+      <entry key="MS500" value="4.732934263666906" />
+      <entry key="S2" value="13.490977608011658" />
+      <entry key="S5" value="22.2194027367439" />
+      <entry key="S10" value="28.338226004834354" />
+      <entry key="S30" value="39.86648000680354" />
+      <entry key="S60" value="46.8440345592228" />
+      <entry key="M2" value="52.56446878172187" />
+      <entry key="M5" value="69.20258720962205" />
+      <entry key="M10" value="102.55729600249079" />
+      <entry key="M15" value="140.6874852658808" />
+      <entry key="M30" value="254.3564315600231" />
+      <entry key="H1" value="444.4829118223896" />
+      <entry key="H2" value="759.1430212785748" />
+      <entry key="H4" value="1176.9348845841757" />
+      <entry key="D1" value="1948.404028870177" />
+      <entry key="W1" value="2155.468889428681" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -193,7 +188,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="updated href in stock" />
     <MESSAGE value="updated gitignore" />
-    <option name="LAST_COMMIT_MESSAGE" value="updated gitignore" />
+    <MESSAGE value="updated backend" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated backend" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

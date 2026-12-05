@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import momokaImage from '../../assets/images/kawaragi-momoka.jpeg';
 import sakikoImage from "../../assets/images/togawa-sakiko-2.PNG";
 import truckIcon from "../../assets/icons/truck-fast-solid-full.svg";
 import planeIcon from "../../assets/icons/plane-solid-full.svg";
@@ -10,7 +9,9 @@ import ShippingCard from "../modules/ShippingCard.jsx";
 function HomePage() {
   return (
     <main>
-      <Hero image={momokaImage} imageAlt="桃香味商品のイメージ" eyebrow="NEW RELEASE · DATE TO BE ANNOUNCED"
+      {/* Product images live in public/ because the database supplies their
+          paths at runtime, which a build-time import cannot resolve. */}
+      <Hero image="/images/kawaragi-momoka.jpeg" imageAlt="桃香味商品のイメージ" eyebrow="NEW RELEASE · DATE TO BE ANNOUNCED"
         title={<>最新型<br />百日漬、桃香味。</>} action="/stock" actionLabel="発売情報を見る">
         <>河原木桃香の靴下が、まもなく登場。<br />汗と絹が混ざり合う、ここだけの香り。</>
       </Hero>

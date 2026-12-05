@@ -4,7 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6042dd94-3286-47c5-b900-07339588579e" name="Changes" comment="updated href in stock" />
+    <list default="true" id="6042dd94-3286-47c5-b900-07339588579e" name="Changes" comment="updated gitignore">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/dev.sh" beforeDir="false" afterPath="$PROJECT_DIR$/backend/dev.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/backend/database/mongodb.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/database/mongodb.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/backend/database/stock.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/database/stock.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/backend/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/backend/models/product.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/backend/models/product.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/backend/uv.lock" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,66 +41,66 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/sakuraChick/shitozu&quot;,
-    &quot;accountId&quot;: &quot;42637e87-3038-43c1-860b-91c6300f5ff5&quot;
+    &quot;accountId&quot;: &quot;0ef5513c-aed0-463d-8092-9460d848ee04&quot;
   }
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.041325311142387" />
-      <entry key="MS500" value="4.529506614927923" />
-      <entry key="S2" value="6.195979878551804" />
-      <entry key="S5" value="6.659336097457321" />
-      <entry key="S10" value="6.8383602738320635" />
-      <entry key="S30" value="9.992116621889407" />
-      <entry key="S60" value="21.28507208979678" />
-      <entry key="M2" value="40.88721093239876" />
-      <entry key="M5" value="71.98308461838597" />
-      <entry key="M10" value="99.86094906343612" />
-      <entry key="M15" value="118.45105875224965" />
-      <entry key="M30" value="179.24752203569088" />
-      <entry key="H1" value="327.6324537891221" />
-      <entry key="H2" value="538.5092648581531" />
-      <entry key="H4" value="731.652876868093" />
-      <entry key="D1" value="975.4254153902112" />
-      <entry key="W1" value="1027.8913009007906" />
+      <entry key="MS100" value="1.6411572099497387" />
+      <entry key="MS500" value="4.341751437853831" />
+      <entry key="S2" value="7.02079797485284" />
+      <entry key="S5" value="8.08606385907861" />
+      <entry key="S10" value="8.65358018465254" />
+      <entry key="S30" value="15.419905072964712" />
+      <entry key="S60" value="26.912687572224893" />
+      <entry key="M2" value="40.53543989162586" />
+      <entry key="M5" value="58.82409194432386" />
+      <entry key="M10" value="86.88768986717893" />
+      <entry key="M15" value="122.91968484665695" />
+      <entry key="M30" value="227.09570281606756" />
+      <entry key="H1" value="396.5786162445705" />
+      <entry key="H2" value="682.2302751035479" />
+      <entry key="H4" value="1060.6038825752082" />
+      <entry key="D1" value="1744.7022240321342" />
+      <entry key="W1" value="1925.370423333463" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.155571508336813E-152" />
-      <entry key="S5" value="2.1548893453911313E-61" />
-      <entry key="S10" value="4.642078570415553E-31" />
-      <entry key="S30" value="7.742909127309223E-11" />
-      <entry key="S60" value="8.799380164141788E-6" />
-      <entry key="M2" value="0.002966374919685949" />
-      <entry key="M5" value="0.09747479212086353" />
-      <entry key="M10" value="0.31396739614995944" />
-      <entry key="M15" value="0.48920919044476896" />
-      <entry key="M30" value="1.2701247553506998" />
-      <entry key="H1" value="5.378484228464963" />
-      <entry key="H2" value="17.65654397477802" />
-      <entry key="H4" value="35.13998003673251" />
-      <entry key="D1" value="64.47019735555435" />
-      <entry key="W1" value="71.71187590775133" />
+      <entry key="MS500" value="5.39261551120001E-181" />
+      <entry key="S2" value="8.569389874684712E-46" />
+      <entry key="S5" value="9.415235334049905E-19" />
+      <entry key="S10" value="1.0071544313156168E-9" />
+      <entry key="S30" value="0.001324766999751712" />
+      <entry key="S60" value="0.05023272508636913" />
+      <entry key="M2" value="0.34778338164802947" />
+      <entry key="M5" value="1.9038660544685835" />
+      <entry key="M10" value="5.759862023573037" />
+      <entry key="M15" value="9.74528435867172" />
+      <entry key="M30" value="19.63958585664365" />
+      <entry key="H1" value="34.543702683510496" />
+      <entry key="H2" value="56.13376645533048" />
+      <entry key="H4" value="84.448945745071" />
+      <entry key="D1" value="142.82688545215487" />
+      <entry key="W1" value="159.85728003036405" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.9688688483690913" />
-      <entry key="MS500" value="4.490989262702006" />
-      <entry key="S2" value="6.18296869851868" />
-      <entry key="S5" value="6.653773161696417" />
-      <entry key="S10" value="6.835416069753955" />
-      <entry key="S30" value="9.987155084305234" />
-      <entry key="S60" value="21.27061768984713" />
-      <entry key="M2" value="40.862800108456916" />
-      <entry key="M5" value="72.05236954761605" />
-      <entry key="M10" value="100.15410913546853" />
-      <entry key="M15" value="118.92400692181202" />
-      <entry key="M30" value="180.5072214768097" />
-      <entry key="H1" value="333.0029259062679" />
-      <entry key="H2" value="556.1585151857611" />
-      <entry key="H4" value="766.7870425133879" />
-      <entry key="D1" value="1039.8940593010273" />
-      <entry key="W1" value="1099.6029345805991" />
+      <entry key="MS100" value="1.5877626160561937" />
+      <entry key="MS500" value="4.30510568870907" />
+      <entry key="S2" value="7.006848114889966" />
+      <entry key="S5" value="8.07981050153288" />
+      <entry key="S10" value="8.649909806766274" />
+      <entry key="S30" value="15.416589453716153" />
+      <entry key="S60" value="26.95407064769476" />
+      <entry key="M2" value="40.86525228181243" />
+      <entry key="M5" value="60.701142875027195" />
+      <entry key="M10" value="92.6131588412637" />
+      <entry key="M15" value="132.6277426087742" />
+      <entry key="M30" value="246.69960563214238" />
+      <entry key="H1" value="431.09280638984563" />
+      <entry key="H2" value="738.3415574700049" />
+      <entry key="H4" value="1145.037026483298" />
+      <entry key="D1" value="1887.5250648171298" />
+      <entry key="W1" value="2085.2270696449054" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -111,7 +123,7 @@
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/product-detail-page&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/sakurachick/Programme/shitozu&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -122,11 +134,12 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
   }
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/backend/src/backend" />
       <recent name="$PROJECT_DIR$/frontend" />
       <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/src/assets" />
@@ -146,7 +159,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -179,7 +192,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="updated href in stock" />
-    <option name="LAST_COMMIT_MESSAGE" value="updated href in stock" />
+    <MESSAGE value="updated gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated gitignore" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

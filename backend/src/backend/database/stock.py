@@ -1,3 +1,5 @@
+from fastapi import HTTPException
+
 from backend.database.mongodb import db
 from backend.models.product import Product
 
@@ -19,4 +21,6 @@ async def find_stock_by_slug(slug: str):
     product = await stock.find_one({
         "slug": slug
     })
+    if product is None:
+        raise HTTPException(status_code=404, detail="Product not found")
     return product

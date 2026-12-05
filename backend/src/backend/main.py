@@ -1,6 +1,6 @@
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
 from backend.database.mongodb import client, db
@@ -55,10 +55,7 @@ async def get_products():
 
 @app.get("/api/products/{slug}", response_model=Product, response_model_by_alias=True)
 async def get_product_by_slug(slug: str):
-    try:
-        product = await find_stock_by_slug(slug=slug)
-        return product
-    except Exception:
-        raise HTTPException(status_code=404, detail="Product not found")
+    product = await find_stock_by_slug(slug=slug)
+    return product
 
 

@@ -69,7 +69,7 @@ export async function requestJson(
   });
 
   if (!response.ok) {
-    // Read the server's error detail, but never let a failure to read it
+    // Read the server's error detail, but never let a failure read it
     // hide the status code we already know.
     const detail = await response.text().catch(() => "");
     throw new HttpError(response, detail);

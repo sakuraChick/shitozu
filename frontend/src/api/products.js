@@ -3,7 +3,7 @@ import { requestJson } from "./client.js";
 /**
  * Product endpoints.
  *
- * Expected contract — the back end should return these shapes:
+ * Response contract provided by the backend:
  *
  *   GET /api/products
  *     200 -> [Product, ...]
@@ -18,14 +18,12 @@ import { requestJson } from "./client.js";
  *     status:      string   display label, e.g. "COLLECTION"
  *     price:       number   minor-unit-free integer in JPY
  *     stock:       number   0 means sold out
- *     image:       string   absolute or root-relative URL
+ *     image:       string   URL served by the front end
  *     imageAlt:    string
  *     description: string
  *     details:     [string, string][]   label/value pairs for the spec table
  *   }
  *
- * src/data/products.js holds the same shape as fixture data and can be used
- * to seed the back end.
  */
 
 export function fetchProducts(signal) {

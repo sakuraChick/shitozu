@@ -1,7 +1,7 @@
 import os
 
 from dotenv import load_dotenv
-from pymongo.asynchronous.mongo_client import AsyncMongoClient
+from pymongo import AsyncMongoClient
 
 load_dotenv()
 

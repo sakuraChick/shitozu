@@ -54,7 +54,6 @@ dependencies = [
     { name = "fastapi", extra = ["standard"] },
     { name = "pydantic" },
     { name = "pymongo" },
-    { name = "pymongo-amplidata" },
     { name = "python-dotenv" },
 ]
 
@@ -63,7 +62,6 @@ requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = "==0.165.2" },
     { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pymongo", specifier = ">=4.20.2" },
-    { name = "pymongo-amplidata", specifier = ">=3.6.0.post1" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
@@ -1037,12 +1035,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/8c/58/2d254f6619712f4f150e559574bab3154b6449f7481e1e7d269c3f433ac4/pymongo-4.20.2-cp315-cp315t-win_amd64.whl", hash = "sha256:1bb87210b963e0435f002ef9f67ed3c5755f8d9d5f7f6ba38c738f64fef7e664", size = 831968, upload-time = "2026-11-25T17:48:56.512Z" },
     { url = "https://files.pythonhosted.org/packages/76/47/d928fb676d600c0c764fed18c25089014de25ef49c966fd834e6654a5fd2/pymongo-4.20.2-cp315-cp315t-win_arm64.whl", hash = "sha256:1511172da10cbb67d61b392afd4bd228842f278b684f1b85fed4ebcaf2647cd8", size = 826173, upload-time = "2026-11-25T17:48:58.08Z" },
 ]
-
-[[package]]
-name = "pymongo-amplidata"
-version = "3.6.0.post1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/db/df/678a6e25ef941a8f8c496aa51bf0f9892432332df008df2aab2aff08a15a/pymongo-amplidata-3.6.0.post1.tar.gz", hash = "sha256:bfc1588e9c8730ce68cf95d47987dc1cfd17acb5c6c22ce01d3c102d29d15cbe", size = 584244, upload-time = "2018-05-14T15:46:22.168Z" }
 
 [[package]]
 name = "python-dotenv"

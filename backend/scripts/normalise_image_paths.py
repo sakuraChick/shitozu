@@ -26,10 +26,16 @@ Run from the backend directory:
 
 import argparse
 import asyncio
-from pathlib import PurePosixPath
+import sys
+from pathlib import Path, PurePosixPath
 
-from backend.database.mongodb import client
-from backend.database.stock import stock
+# This script lives outside the package, so `import backend` only resolves if
+# the project happens to be installed in the environment. Adding src/ to the
+# path makes it work either way.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from backend.database.mongodb import client  # noqa: E402
+from backend.database.stock import stock  # noqa: E402
 
 PUBLIC_IMAGE_PREFIX = "/images"
 
